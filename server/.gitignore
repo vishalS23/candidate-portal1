@@ -1,0 +1,15 @@
+# Node dependencies
+node_modules
+
+# Environment variables
+.env
+
+# Uploaded files
+uploads/resumes
+
+# Logs
+*.log
+
+# macOS / system junk
+.DS_Store
+Thumbs.db
